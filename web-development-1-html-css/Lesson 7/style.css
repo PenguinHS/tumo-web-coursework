@@ -1,0 +1,154 @@
+.main{
+	width: 1024px;
+	margin: auto;	
+}
+.content{
+display: flex;
+}
+.dzax{
+width: 60%;
+}
+.aj{
+width: 40%;
+}
+.nerqev{
+	display: flex;
+	justify-content: space-around;
+}
+.poqr{
+	width: 40%;
+}
+.nkar{
+	width: 100%;
+}
+.Product{
+	width: 200px;
+	background-color: #c4c3c2;
+	border: 3px solid #fff; 
+	padding: 10px;
+	margin: 15px;
+	border-radius: 15px;
+	text-align: center;
+	font-family: 'Tahoma', sans-serif;
+}
+.product_image{
+	width: 100%;
+	border-radius: 15px;
+
+}
+.product_link{
+	color: #fff;
+	background-color: #0000ff;
+	text-decoration: none;
+	font-family: 'Tahoma', sans-serif;
+	border-radius: 20px;
+	padding: 10px;
+	display: inline-block;
+}
+.shop{
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	margin: auto;
+}
+.content{
+	display: flex;
+	font-family: 'Tahoma', sans-serif;
+}
+.dzax{
+	width: 50%;
+	justify-content: center;
+}
+.aj{
+	width: 50%;
+}
+.main{
+	width: 1000px;
+	margin: auto;
+}
+.map{
+	width: 100%;
+	height: 450px;
+	border-radius: 25px;
+}
+.sumbit{
+	color: #000;
+	background-color: #88b998;
+	text-decoration: none;
+	text-align: center;
+	font-family: 'Tahoma', sans-serif;
+	border-radius: 20px;
+	padding: 7px;
+	margin-left: 45px;
+	display: inline-block;
+	width: 100px;
+	border:none;
+}
+.sumbit:hover{
+	color: #000;
+	background-color: #a3c8af;
+}
+.dasht{
+	width: 200px;
+	height: 20px;
+}
+.bac_text{
+	width: 200px;
+	height: 40px;
+}
+body{
+	background-color: #bdd8c6;
+}
+
+.menu{
+	display: flex;
+	list-style-type: none;
+	margin: 0px;
+	padding: 0px;
+}
+.menu_link{
+	color: #fff;
+	text-decoration: none;
+	padding: 10px;
+	display: inline-block;
+}
+.header{
+	background-color: #000;
+	display: flex;
+	justify-content: space-between;
+
+}
+.menu_link:hover{
+	background-color: #0000ff;
+}
+.logo{
+	width: 50px;
+	height: 50px;
+}
+.footer{
+	background-color: #000;
+	display: flex;
+	justify-content: space-between;
+}
+.icon{
+	width: 30px;
+	height: 30px;
+}
+.logo2{
+	color: #fff;
+	text-decoration: none;
+	padding: 10px;
+	display: inline-block;
+	margin: 5px;
+
+}
+.icon_box{
+	display: flex;
+	justify-content: flex-end;
+}
+.name{
+	color: #fff;
+	font-family: 'Tahoma',sans-serif;
+}
+
+

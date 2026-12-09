@@ -1,0 +1,25 @@
+.main{
+	width: 1024px;
+	margin: auto;	
+}
+.content{
+display: flex;
+}
+.dzax{
+width: 60%;
+}
+.aj{
+width: 40%;
+}
+.nerqev{
+	display: flex;
+	justify-content: space-around;
+}
+.poqr{
+	width: 40%;
+}
+.nkar{
+	width: 100%;
+}
+
+	

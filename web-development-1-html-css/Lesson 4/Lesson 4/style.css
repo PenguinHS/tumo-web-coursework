@@ -1,0 +1,37 @@
+.Product{
+	width: 200px;
+	background-color: #e1d0c1;
+	border: 3px solid #e7d9cd; 
+	padding: 10px;
+	margin: 15px;
+	border-radius: 15px;
+	text-align: center;
+	font-family: 'Tahoma', sans-serif;
+}
+.product_image{
+	width: 100%;
+	border-radius: 15px;
+
+}
+.product_link{
+	color: #000;
+	background-color: #ceb39c;
+	text-decoration: none;
+	font-family: 'Tahoma', sans-serif;
+	border-radius: 20px;
+	padding: 10px;
+	display: inline-block;
+}
+product_link:hover{
+	background-color: #dac6b5;
+}
+
+.shop{
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	margin: auto;
+}
+body{
+	background-color: #ede3da;
+}

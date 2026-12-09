@@ -1,0 +1,33 @@
+
+.Vernagir{
+	color: #568c1c;
+    text-shadow: 4px 4px 4px #4c4c4c;
+	text-align: center;
+	font-family: 'Young Serif', serif;
+	font-size: 50px;
+	font-style: inherit;
+}
+.Entavernagir1{
+	color: white;
+	background-color: #547ca5;
+	text-align: center;
+	text-decoration: underline;
+	text-transform: lowercase;
+}
+.Entavernagir2{
+	color: white;
+	background-color: #547ca5;
+	text-align: center;
+	text-decoration: line-through;
+	text-transform: lowercase;
+}
+.text1, .text2, .text3{
+	font-family: 'Young Serif', serif;
+	text-indent: 50px;
+}
+.text3{
+	text-decoration: line-through;
+}
+
+
+

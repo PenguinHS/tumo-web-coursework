@@ -1,0 +1,230 @@
+/*index.html*/
+.main{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-around;
+	width: 1024px;
+	margin: auto;	
+}
+.content{
+	display: flex;
+}
+.dzax{
+    width: 60%;
+}
+.single-nkar {
+	width: 510px;
+	height: 510px;
+}
+.aj{
+    width: 30%; 
+}
+.about{
+	font-family: 'Young Serif', serif;
+}
+.nerqev{
+	display: flex;
+	justify-content: space-around;
+}
+.images{
+	display: flex;
+	flex-direction: column;
+}
+.poqr{
+	width: 30%;
+}
+.nkar{
+	width: 100%;
+}
+.click{
+	color: #000;
+	font-family:'Young Serif', serif;
+}
+.click:hover{
+	color: #808080;
+}
+body{
+	background-color: #ede3da;
+}
+
+/*shop.html*/
+
+.Product{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-around;
+	width: 200px;
+	background-color: #e1d0c1;
+	border: 3px solid #e7d9cd; 
+	padding: 10px;
+	margin: 15px;
+	border-radius: 15px;
+	text-align: center;
+	font-family: 'Tahoma', sans-serif;
+}
+.product_image{
+	width: 100%;
+	border-radius: 15px;
+
+}
+.product_link{
+	color: #000;
+	background-color: #c8aa8f;
+	text-decoration: none;
+	font-family: 'Tahoma', sans-serif;
+	border-radius: 20px;
+	padding: 10px;
+	display: inline-block;
+}
+.product_link:hover{
+	color: #fff;
+	background-color: #d4bda8;
+}
+
+.shop{
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	margin: 75px;
+}
+body{
+	background-color: #ede3da;
+}
+
+/*contact.html*/
+
+.content{
+	display: flex;
+	font-family: 'Tahoma', sans-serif;
+	margin: 68px;
+}
+.dzax{
+	width: 50%;
+	display: flex;
+	justify-content: center;
+}
+.aj{
+	width: 50%;
+}
+.map{
+	width: 100%;
+	height: 450px;
+	border-radius: 25px;
+}
+.sumbit{
+	color: #000;
+	background-color: #dac6b5;
+	text-decoration: none;
+	text-align: center;
+	font-family: 'Tahoma', sans-serif;
+	border-radius: 20px;
+	padding: 7px;
+	margin: 10px;
+	margin-left: 50px;
+	display: inline-block;
+	width: 100px;
+	border:none;
+}
+.sumbit:hover{
+	color: #000;
+	background-color: #e1d0c1;
+}
+.dasht{
+	width: 200px;
+	height: 20px;
+}
+.bac_text{
+	width: 200px;
+	height: 40px;
+}
+body{
+	background-color: #ede3da;
+}
+
+
+/*page.html*/
+
+
+.erkrordakan,.axyusak,.glxavor{
+	text-align: center;
+	border: #dac6b5 2px solid;
+}
+
+.axyusak{
+	width: 700px
+	border-collapse: collapse;
+	border: #dac6b5 2px solid;
+	padding: 6px;
+	margin: auto;
+}
+.vernagir{
+	text-align: center;
+}
+
+.content_page{
+	margin: 100px;
+	justify-content: center;
+}
+.erkrordakan{
+	width: 200px;
+}
+.glxavor{
+	background-color: #ceb39c;
+}
+
+/*header and footer*/
+
+.menu{
+	display: flex;
+	font-size: 20px;
+	list-style-type: none;
+	margin: 10px;
+	padding: 0px;
+}
+.menu_link{
+	color: #000;
+	text-decoration: none;
+	padding: 10px;
+	display: inline-block;
+}
+.header{
+	background-color: #ceb39c;
+	display: flex;
+	justify-content: space-between;
+
+}
+.menu_link:hover{
+	background-color: #c2a083;
+}
+.logo{
+	width: 45px;
+	height: 50px;
+	margin-left: 10px;
+	margin-top: 5px;
+}
+.footer{
+	background-color: #ceb39c;
+	display: flex;
+	justify-content: space-between;
+}
+.icon_img{
+	width: 30px;
+	height: 30px;
+}
+.icon{
+	color: #fff;
+	text-decoration: none;
+	padding: 3px;
+	display: inline-block;
+	margin: 15px;
+}
+.icon_box{
+	display: flex;
+	justify-content: flex-end;
+}
+.name{
+	color: #000;
+	font-family: 'Young Serif', serif;
+	margin-right: 10px;
+	font-size: 20px;
+}
